@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.wrapper {
+  width: 1200px;
+  margin: 100px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Head */
+.head {
+  width: 300px;
+  height: 240px;
+  border: 3px solid rgb(36, 30, 31);
+  background-color: rgb(116, 67, 50);
+  border-radius: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* Face */
+.face {
+  width: 250px;
+  height: 200px;
+  border: 3px solid rgb(36, 30, 31);
+  border-radius: 40%;
+  background-color: rgb(255, 180, 112);
+  position: relative;
+}
+
+.face::before {
+  content: "";
+  display: inline-block;
+  width: 61px;
+  height: 67px;
+  border-bottom: 13px solid rgb(36, 30, 31);
+  border-radius: 24px;
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.face::after {
+  content: "";
+  width: 0;
+  height: 0;
+  background-color: transparent;
+  border-left: 20px solid transparent;
+  border-right: 20px solid transparent;
+  border-bottom: 20px solid rgb(36, 30, 31);
+  border-radius: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+/* Eyebrow */
+.eyebrow-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+}
+
+.eyebrow {
+  margin-top: 30px;
+  width: 30px;
+  height: 10px;
+  background-color: rgb(36, 30, 31);
+  border-radius: 20px;
+}
+
+/* Eyes */
+.eyes-wrap {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.eyes {
+  width: 50px;
+  height: 50px;
+  border: 2px solid rgb(36, 30, 31);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eyes-iris {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: rgb(36, 30, 31);
+}
+
+.eyes-pupil {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgb(255, 255, 255);
+  position: relative;
+  top: 8px;
+  left: 7px;
+}
+/* Left Ear */
+.left-ear {
+  width: 210px;
+  height: 190px;
+  border: 3px solid rgb(36, 30, 31);
+  border-radius: 50%;
+  background-color: rgb(116, 67, 50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  transform: translate(-99%, -48%);
+}
+
+.left-ear__inner {
+  width: 160px;
+  height: 140px;
+  border: 3px solid rgb(36, 30, 31);
+  border-radius: 50%;
+  background-color: rgb(81, 48, 29);
+}
+
+/* Right Ear */
+.right-ear {
+  width: 210px;
+  height: 190px;
+  border: 3px solid rgb(36, 30, 31);
+  border-radius: 50%;
+  background-color: rgb(116, 67, 50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  transform: translate(99%, -48%);
+}
+
+.right-ear__inner {
+  width: 160px;
+  height: 140px;
+  border: 3px solid rgb(36, 30, 31);
+  border-radius: 50%;
+  background-color: rgb(81, 48, 29);
+}
